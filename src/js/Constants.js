@@ -29,10 +29,10 @@ if (typeof J$ === 'undefined') {
 
     var APPLY = Constants.APPLY = Function.prototype.apply;
     var CALL = Constants.CALL = Function.prototype.call;
-    APPLY.apply = APPLY;
-    APPLY.call = CALL;
-    CALL.apply = APPLY;
-    CALL.call = CALL;
+    // APPLY.apply = APPLY;
+    // APPLY.call = CALL;
+    // CALL.apply = APPLY;
+    // CALL.call = CALL;
 
     var HAS_OWN_PROPERTY = Constants.HAS_OWN_PROPERTY = Object.prototype.hasOwnProperty;
     Constants.HAS_OWN_PROPERTY_CALL = Object.prototype.hasOwnProperty.call;
